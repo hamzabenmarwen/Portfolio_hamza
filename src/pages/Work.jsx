@@ -8,6 +8,16 @@ const Work = () => {
 
   const projects = [
     {
+      id: 'rag-university-assistant',
+      title: 'RAG University Assistant',
+      category: 'Hybrid RAG & Document Intelligence Platform',
+      description: 'A multilingual university AI assistant built with Clean Architecture FastAPI, combining Hybrid Retrieval (Dense FAISS + Sparse Okapi BM25 via Reciprocal Rank Fusion), per-session PDF Document RAG, calibrated intent classification, and an active learning feedback loop.',
+      tags: ['Python', 'FastAPI', 'FAISS', 'BM25 + RRF', 'Gemini API', 'Docker'],
+      year: '2026',
+      image: '/assistant-main.jpg',
+      color: '#4a9eff',
+    },
+    {
       id: 'assiette-gourmande',
       title: 'Assiette Gourmande',
       category: 'Smart Catering Platform (Master PFE)',

@@ -27,6 +27,7 @@ const getPageName = (pathname) => {
   if (pathname.startsWith('/work/')) {
     const id = pathname.split('/work/')[1]
     const names = {
+      'rag-university-assistant': 'RAG Assistant',
       'assiette-gourmande': 'Assiette Gourmande',
       'mon-cabinet': 'Mon Cabinet',
       'service-apv': 'Service APV',

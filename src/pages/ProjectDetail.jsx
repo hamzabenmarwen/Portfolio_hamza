@@ -5,6 +5,32 @@ const ProjectDetail = () => {
   const { id } = useParams()
 
   const projects = {
+    'rag-university-assistant': {
+      title: 'RAG University Assistant',
+      category: 'Hybrid RAG & Document Intelligence Platform',
+      year: '2026',
+      client: 'Personal Project',
+      role: 'AI & Full-Stack Developer',
+      duration: 'Completed',
+      description: 'A multilingual university AI assistant built with Clean Architecture FastAPI, combining Hybrid Retrieval (Dense FAISS + Sparse Okapi BM25 via Reciprocal Rank Fusion), per-session PDF Document RAG, calibrated intent classification, and an active learning feedback loop.',
+      longDescription: `RAG University Assistant is a production-oriented multilingual AI assistant designed with Clean Architecture across domain, application, infrastructure, and presentation layers inside a FastAPI web application.
+
+Key features include:
+• Hybrid Retrieval (Dense + Sparse + RRF): Encodes 1,112 FAQ entries (~5,500 utterances) using multilingual-MiniLM-L12-v2 in a persisted FAISS IndexFlatIP index, fused with accent-normalized Okapi BM25 via Reciprocal Rank Fusion (RRF) and optional CrossEncoder reranking.
+• Per-Chat PDF Document RAG: Extracts uploaded PDFs page-by-page with PyMuPDF into overlapping chunks, embeds them into an isolated per-session FAISS index, and cites sources with page numbers.
+• 3-Tier Semantic Confidence Routing: Routes queries between direct_faq (verified instant answers), hybrid_rag / pdf_rag (grounded LLM generation via Google Gemini, Hugging Face Inference, or offline extractive RAG), and an out-of-domain guardrail.
+• Balanced Intent Classification: Trains a class-weighted TF-IDF + Logistic Regression classifier across 14 categories (0.9044 Weighted F1 on 5-fold stratified CV).
+• Feedback & Active Learning Loop: Collects user ratings and guardrail-rejected queries in JSONL, visualized on a /feedback dashboard and exportable for knowledge base expansion.
+• Offline Benchmark & Testing: Zero-leakage evaluation reaching 73.25% Recall@5 and 0.5845 MRR@5 with Hybrid RRF, backed by an isolated pytest suite and Docker Compose setup.`,
+      technologies: ['Python', 'FastAPI', 'FAISS', 'Okapi BM25', 'Sentence-Transformers', 'PyMuPDF', 'scikit-learn', 'Gemini API', 'Docker', 'pytest'],
+      images: [
+        '/assistant-main.jpg',
+      ],
+      video: null,
+      liveUrl: null,
+      githubUrl: 'https://github.com/hamzabenmarwen/rag-university-assistant',
+      color: '#4a9eff',
+    },
     'assiette-gourmande': {
       title: 'Assiette Gourmande',
       category: 'Smart Catering Platform (Master PFE)',
