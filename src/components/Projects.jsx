@@ -15,7 +15,7 @@ const Projects = () => {
       category: 'Hybrid RAG & Document Intelligence Platform',
       tags: ['FastAPI', 'Hybrid RAG', 'FAISS', 'Python'],
       year: '2026',
-      image: '/assistant-main.jpg',
+      image: '/assistant.png',
     },
     {
       id: 'assiette-gourmande',
@@ -23,7 +23,7 @@ const Projects = () => {
       category: 'Smart Catering Platform (Master PFE)',
       tags: ['React', 'FastAPI', 'Node.js', 'AI RAG'],
       year: '2026',
-      image: '/assiette-main.jpg',
+      image: '/assiette.png',
     },
     {
       id: 'mon-cabinet',

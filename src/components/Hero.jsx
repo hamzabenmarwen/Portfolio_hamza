@@ -97,7 +97,7 @@ const Hero = () => {
               className="inline-block text-[#c9a227] text-base md:text-xl lg:text-2xl italic font-serif"
               style={{ fontFamily: "'Playfair Display', serif" }}
             >
-              — Full-Stack Developer
+              — Full-Stack & AI Developer
             </motion.span>
           </div>
 
@@ -125,8 +125,8 @@ const Hero = () => {
           className="mt-12 md:mt-16 lg:mt-20 flex flex-col md:flex-row justify-between items-start md:items-end gap-8 pt-8 border-t border-white/10"
         >
           <p className="max-w-xl text-[#999] text-base md:text-lg leading-relaxed font-light">
-            Full-Stack Developer with 3 professional internships. Crafting modern,
-            scalable web applications with microservices and a passion for integrating AI capabilities. Based in Tunisia.
+            Designing and shipping production-ready web platforms, microservices architectures,
+            and intelligent RAG &amp; LLM systems. Merging clean engineering with applied AI to build scalable digital products from Tunisia.
           </p>
 
           <a

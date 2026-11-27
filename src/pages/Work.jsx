@@ -14,7 +14,7 @@ const Work = () => {
       description: 'A multilingual university AI assistant built with Clean Architecture FastAPI, combining Hybrid Retrieval (Dense FAISS + Sparse Okapi BM25 via Reciprocal Rank Fusion), per-session PDF Document RAG, calibrated intent classification, and an active learning feedback loop.',
       tags: ['Python', 'FastAPI', 'FAISS', 'BM25 + RRF', 'Gemini API', 'Docker'],
       year: '2026',
-      image: '/assistant-main.jpg',
+      image: '/assistant.png',
       color: '#4a9eff',
     },
     {
@@ -24,7 +24,7 @@ const Work = () => {
       description: 'An intelligent microservices platform featuring 6 services (Node.js/FastAPI), 4 PostgreSQL databases, and 5 AI modules (RAG chatbot with Gemini & FAISS, Prophet demand forecasting, meal recommendation, kitchen OCR, optimization). Built with React/TypeScript, Socket.IO, and Flouci payment integration.',
       tags: ['React', 'Node.js', 'FastAPI', 'PostgreSQL', 'AI RAG', 'Prophet'],
       year: '2026',
-      image: '/assiette-main.jpg',
+      image: '/assiette.png',
       color: '#c9a227',
     },
     {

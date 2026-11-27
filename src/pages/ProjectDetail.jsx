@@ -24,7 +24,7 @@ Key features include:
 • Offline Benchmark & Testing: Zero-leakage evaluation reaching 73.25% Recall@5 and 0.5845 MRR@5 with Hybrid RRF, backed by an isolated pytest suite and Docker Compose setup.`,
       technologies: ['Python', 'FastAPI', 'FAISS', 'Okapi BM25', 'Sentence-Transformers', 'PyMuPDF', 'scikit-learn', 'Gemini API', 'Docker', 'pytest'],
       images: [
-        '/assistant-main.jpg',
+        '/assistant.png',
       ],
       video: null,
       liveUrl: null,
@@ -51,9 +51,7 @@ Key features include:
 • Payment Portal: Integrates Tunisia's local payment gateway Flouci.`,
       technologies: ['React', 'Node.js', 'FastAPI', 'PostgreSQL', 'LangChain', 'FAISS', 'Gemini API', 'Prophet', 'Socket.io', 'Flouci'],
       images: [
-        '/assiette-main.jpg',
-        '/assiette-2.jpg',
-        '/assiette-3.jpg',
+        '/assiette.png',
       ],
       video: null,
       liveUrl: null,
