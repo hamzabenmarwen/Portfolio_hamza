@@ -10,6 +10,14 @@ const Projects = () => {
 
   const projects = [
     {
+      id: 'rag-university-assistant',
+      title: 'RAG University Assistant',
+      category: 'Hybrid RAG & Document Intelligence Platform',
+      tags: ['FastAPI', 'Hybrid RAG', 'FAISS', 'Python'],
+      year: '2026',
+      image: '/assistant-main.jpg',
+    },
+    {
       id: 'assiette-gourmande',
       title: 'Assiette Gourmande',
       category: 'Smart Catering Platform (Master PFE)',
